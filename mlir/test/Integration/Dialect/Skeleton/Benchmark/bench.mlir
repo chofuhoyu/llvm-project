@@ -11,8 +11,8 @@
 //   * driver, GPU forced unavailable (the same binaries, placed on the CPU)
 //   * artifact (CPU only by design: an artifact carries no device code)
 //
-// The timings themselves are recorded in caelum/doc/benchmark.md; only their
-// shape is checked here, so the test does not depend on the machine.
+// The timings themselves are documented outside the code repository; only
+// their shape is checked here, so the test does not depend on the machine.
 
 // RUN: %skeletonxx %S/bench.cpp --run \
 // RUN:   --shared-lib=%mlir_cuda_runtime --shared-lib=%mlir_runner_utils \
